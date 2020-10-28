@@ -11,4 +11,7 @@
 
 ## Install NPM Dependencies
 
+## Install
+<img src="https://i.imgur.com/7wnKKQ2.png" width="500">
+
 ## Start the bot
