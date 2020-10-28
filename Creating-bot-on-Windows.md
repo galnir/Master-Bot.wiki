@@ -27,6 +27,10 @@
 2. Then follow [this guide](https://github.com/galnir/Master-Bot/wiki/Creating-configuration-file) to see what you need to put in the file.
 3. Come back to this guide once you have created and entered details into the config.json file.
 
+## Inviting the bot
+1. Go to `https://discord.com/api/oauth2/authorize?client_id=**BOT-ID-HERE**&permissions=0&scope=bot`, but use your bot's id.
+2. You can get your bot id from the Discord [Developer Portal](https://discord.com/developers/applications).
+
 ## Starting your bot
 1. Back to command prompt, make sure you are within the bot root directory.
 2. You can do this by typing `cd C:\Bots\master-bot` (or whatever your file path is for your bot)
