@@ -30,7 +30,8 @@
 ## Inviting the bot
 1. Go to `https://discord.com/api/oauth2/authorize?client_id=**BOT-ID-HERE**&permissions=0&scope=bot`
 2. Make sure you replace `**BOT-ID-HERE**`, with your bot's actual id.
-2. You can get your bot id from the Discord [Developer Portal](https://discord.com/developers/applications).
+3. You can get your bot id from the Discord [Developer Portal](https://discord.com/developers/applications).
+4. Once on that page, you will have to "authorize" the bot to join one of your servers.
 
 ## Starting your bot
 1. Back to command prompt, make sure you are within the bot root directory.
