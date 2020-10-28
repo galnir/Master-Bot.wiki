@@ -12,7 +12,7 @@ You will need to create a file in the bot root directory named **config.json** a
   "geniusLyricsAPI": "genius-api-key"
 }
 ```
-**For basic functionality, you only need to enter the discord_owner_id and your bot token.**
+_Note: For basic functionality, you only need to enter the ``discord_owner_id`` and your ``token``. If you want all commands to work then you'll need API keys. You can get them from the links below._
 
 ***
 
