@@ -12,6 +12,10 @@ You will need to create a file in the bot root directory named **config.json** a
   "geniusLyricsAPI": "genius-api-key"
 }
 ```
+**For basic functionality, you only need to enter the discord_owner_id and your bot token.**
+
+***
+
 ## Getting API Keys
 * [Find your Discord User ID](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-)
 * [Get Tenor API](https://tenor.com/developer/keyregistration)
