@@ -28,7 +28,8 @@
 3. Come back to this guide once you have created and entered details into the config.json file.
 
 ## Inviting the bot
-1. Go to `https://discord.com/api/oauth2/authorize?client_id=**BOT-ID-HERE**&permissions=0&scope=bot`, but use your bot's id.
+1. Go to `https://discord.com/api/oauth2/authorize?client_id=**BOT-ID-HERE**&permissions=0&scope=bot`
+2. Make sure you replace `**BOT-ID-HERE**`, with your bot's actual id.
 2. You can get your bot id from the Discord [Developer Portal](https://discord.com/developers/applications).
 
 ## Starting your bot
