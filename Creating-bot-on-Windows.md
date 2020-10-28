@@ -11,9 +11,9 @@
 ## Installing Python
 1. Go to [python.org](https://python.org)
 2. Download the latest version.
-3. Follow the on-screen instructions to install.
-    a. _Make sure you select "add Python to PATH"_.
-    b. _Make sure you select "disable path file limit".
+3. Follow the on-screen instructions to install.<br>
+    a. _Make sure you select "add Python to PATH"_.<br>
+    b. _Make sure you select "disable path file limit"_.
 
 ## Install NPM Modules
 1. Open command prompt as administrator
