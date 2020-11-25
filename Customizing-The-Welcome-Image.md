@@ -1,6 +1,5 @@
-### Getting Started
->  
- The welcome image uses Canvas which has a ton of options that you can explore and customize. Some customizations are harder to do than others and this page is here to make it as understandable. The options we want to change are inside the `index.js` file that is located in the Master-Bot root folder, which is the same folder that your config.json that you created earlier is in. You can edit `index.js` using your favorite text editor or coding program. The screenshots are from Visual Code Studios but the idea is the same. 
+### Getting Started 
+>  The welcome image uses Canvas which has a ton of options that you can explore and customize. Some customizations are harder to do than others and this page is here to make it understandable. The options we want to change are inside the `index.js` file that is located in the Master-Bot root folder, which is the same folder that your config.json that you created earlier is in. You can edit `index.js` using your favorite text editor or coding program. The screenshots are from Visual Code Studios but the idea is the same. 
 
 ### Changing Background Image
 *  **JPEG** (Recommended Format)
