@@ -13,7 +13,7 @@
 > 2. Place wallpaper inside '/Master-Bot/resources/welcome/' folder 
 > 3. Inside of `index.js` search for `background` and change the filename to you desired image
 ![image](https://user-images.githubusercontent.com/12632936/100312389-d2d94480-2f77-11eb-8a0b-1905d539e798.png)
-some systems do need additional libraries in order for canvas to use them. You can find more information [Here.](https://github.com/Automattic/node-canvas#compiling)
+Some systems need additional libraries in order to use them, like SVG, GIF, and PNG. You can find more information [Here.](https://github.com/Automattic/node-canvas#compiling)
 >4. Save your work and you are done
 
 ### Adding/Changing Fonts
