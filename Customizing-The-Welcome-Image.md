@@ -3,13 +3,12 @@
 ![image](https://user-images.githubusercontent.com/12632936/100174843-df37a180-2e92-11eb-928d-e3d8d557d73c.png)
 
 ### Changing Background Image
->*  **JPG** (Recommended Format)
-> 1. Find(or make) an image that you like  
+>*  **JPG** (Easy Method)
+> 1. Find(or make) an image that you like (JPG)  
 > 2. Rename your Image to `wallpaper.jpg`
 > 3. Move/Replace the old wallpaper inside '/Master-Bot/resources/welcome/' folder with your disired image
 > 4. Done
->*  **Other Formats**
->These steps will be the same for image formats that are not JPG like PNG and SVG
+>*  **Other Method**
 > 1. Find(or make) an image that you like  
 > 2. Place wallpaper inside '/Master-Bot/resources/welcome/' folder 
 > 3. Inside of `index.js` search for `background` and change the filename to you desired image
