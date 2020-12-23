@@ -32,7 +32,7 @@ Here we will cover some common issues some users may encounter when installing t
 > 2. Switch to hosting it locally or one of the other web hosting services that are out there
 
 ### API Command Issues/Limits ###
-> Some commands need a unique API key/token in order to use them. You need to make sure you have grabbed the correct API type when you created your key/token. Each API has its own limits, some are per minute and others per day
+> Some commands need a unique API key/token in order to use them, you need to make sure you grabbed the correct API type when you created your key/token, and that each API has its own limits.
 >  * [YouTube v3 API](https://developers.google.com/youtube/v3/getting-started) - 10,000 units per day
 >  * [News API](https://newsapi.org/) - 100 requests per day
 >  * [Yandex API](https://translate.yandex.com/developers/keys) - Whatever you limit you paid for
