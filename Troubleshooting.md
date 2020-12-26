@@ -23,10 +23,10 @@ Here we will cover some common issues some users may encounter when installing t
 > 2. Grab [Visual Code Studio](https://code.visualstudio.com/download) if you want have an Editor
 >
 > #### Linux (Local Host) ####
-> 1. You can install just the bare essentails `sudo apt-get install -y build-essential` in terminal
+> 1. You can install just the bare essentials `sudo apt-get install -y build-essential` in terminal
 >
 > #### Web Hosts ####
-> Web hosts like [Heroku](https://www.heroku.com/), [Glitch.com](https://glitch.com/), and [repl.it](https://repl.it/) don't usually have troubles with the dependencies in Master-Bot. Each web host differ from each other, and outside of the guide.
+> Web hosts like [Heroku](https://www.heroku.com/), [Glitch.com](https://glitch.com/), and [repl.it](https://repl.it/) don't usually have troubles with the dependencies in Master-Bot. Each web host differ from each other, and outside of this wiki page.
 > 1. Look at the Forums or Support page of the hosting service for people that are using for similar issues
 >
 > 2. Switch to hosting it locally or one of the other web hosting services that are out there
