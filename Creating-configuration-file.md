@@ -23,9 +23,12 @@ When enabling "invite" remember to have the bot set to a public bot in the Disco
 
 ## Getting API Keys
 * [Find your Discord User ID](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-)
+* [Get your Discord bot token](https://discord.com/developers/applications/)
+* [Get YouTube API](https://developers.google.com/youtube/v3/getting-started)
+* [Get Genius API](https://genius.com/api-clients/new)
 * [Get Tenor API](https://tenor.com/developer/keyregistration)
 * [Get News API](https://newsapi.org/)
-* [Get YouTube API](https://developers.google.com/youtube/v3/getting-started)
 * [Get Yandex API](https://translate.yandex.com/developers/keys)
-* [Get Genius API](https://genius.com/api-clients/new)
+* [Get Twitch API](https://dev.twitch.tv/console/apps)
+
 
