@@ -5,14 +5,14 @@ Here we will cover some common issues some users may encounter when installing t
 >
 > 1. Do not open an issue if you simply "copied" code over from this repository to your bot/existing bot. This is absolutely not recommended and will not work as expected. If you did so, the next steps won't assist you.
 >
-> 2. Did you install discord.js-commando and discord.js#master correctly? When running `npm view discord.js version` you should get **12.5.1**, and you should get **0.11.0-dev** from running `npm view discord.js-commando version`.
+> 2. Did you install discord.js-commando and discord.js#master correctly? When running `npm view discord.js version` you should get **12.5.1**, and you should get **0.11.1** from running `npm view discord.js-commando version`.
 >
 > 3. Go to your dependencies section in your package.json, you should see discord.js and discord.js-commando listed like this:
-> `"discord.js": "github:discordjs/discord.js#master",`
+> `"discord.js": "github:discordjs/discord.js#stable",`
 > `"discord.js-commando": "github:discordjs/Commando"`
 > If there are numbers instead of "GitHub....", replace them with the "GitHub" versions and hit `npm install`.
 >
-> 4. Make sure you have installed [Python 2.7](https://www.python.org/download/releases/2.7/) and [FFmpeg](https://www.ffmpeg.org/download.htm) correctly.
+> 4. Make sure you have installed [Python 2.7](https://www.python.org/download/releases/2.7/) correctly.
 
 ### Error Installing Dependencies ###
 > There is a couple of dependencies like Canvas, Quick.db that need a compiler other than Python 2.7 in order to install them
