@@ -15,7 +15,7 @@ You will need to create a file in the bot root directory named **config.json** a
   "twitchClientSecret": "Your-Client-Secret"
 }
 ```
-_Note: For basic functionality, you only need to enter the ``discord_owner_id`` and your ``token``. If you want all commands to work then you'll need API keys. You can get them from the links below._
+_Note: For basic functionality, you only need to enter the ``discord_owner_id``, ``youtubeAPI``, ``prefix``, and your ``token``. If you want all commands to work then you'll need API keys. You can get them from the links below._
 
 When enabling "invite" remember to have the bot set to a public bot in the Discord Developer portal.
 
