@@ -10,7 +10,6 @@ You will need to create a file in the bot root directory named **config.json** a
   "geniusLyricsAPI": "genius-api-key",
   "tenorAPI": "tenor-API-key",
   "newsAPI": "news-api-key",
-  "yandexAPI": "yandex-api-key",
   "twitchClientID": "Your-Client-ID",
   "twitchClientSecret": "Your-Client-Secret"
 }
@@ -28,7 +27,6 @@ When enabling "invite" remember to have the bot set to a public bot in the Disco
 * [Get Genius API](https://genius.com/api-clients/new)
 * [Get Tenor API](https://tenor.com/developer/keyregistration)
 * [Get News API](https://newsapi.org/)
-* [Get Yandex API](https://translate.yandex.com/developers/keys)
 * [Get Twitch API](https://dev.twitch.tv/console/apps)
 
 
