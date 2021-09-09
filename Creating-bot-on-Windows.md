@@ -1,6 +1,6 @@
 ## Install Node
 1. Go to [nodejs.org](NodeJS.org).
-2. Download the LTS version.
+2. Download the current version(v16).
 3. Follow the on-screen instructions to install.
 
 ## Installing Git
