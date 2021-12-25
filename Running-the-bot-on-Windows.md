@@ -8,12 +8,8 @@
 2. Download the latest version.
 3. Follow the on-screen instructions to install.
 
-## Installing Python
-1. Go to [python.org](https://python.org)
-2. Download the latest version.
-3. Follow the on-screen instructions to install.<br>
-    a. _Make sure you select "add Python to PATH"_.<br>
-    b. _Make sure you select "disable path file limit"_.
+## Installing Java 13
+1. Get it from [here](https://www.azul.com/downloads/?version=java-13-mts&os=windows&architecture=x86-64-bit&package=jdk).
 
 ## Install NPM Modules
 1. Open command prompt as administrator
@@ -24,8 +20,14 @@
 
 ## Configuration file
 1. Create a file in the bot's root directory called "config.json"
-2. Then follow [this guide](https://github.com/galnir/Master-Bot/wiki/Creating-configuration-file) to see what you need to put in the file.
-3. Come back to this guide once you have created and entered details into the config.json file.
+2. See in the README what needs to be included in the file
+
+## Application.yml file
+1. Create a file called application.yml.
+2. Copy everything from [here](https://github.com/freyacodes/Lavalink/blob/master/LavalinkServer/application.yml.example) to the file.
+
+## Lavalink
+1. Download the latest lavalink jar from [here](https://github.com/Cog-Creators/Lavalink-Jars/releases) and place it in the projects root directory(same place as application.yml).
 
 ## Inviting the bot
 1. Go to `https://discord.com/api/oauth2/authorize?client_id=**BOT-ID-HERE**&permissions=0&scope=bot`
@@ -35,6 +37,6 @@
 
 ## Starting your bot
 1. Back to command prompt, make sure you are within the bot root directory.
-2. You can do this by typing `cd C:\Bots\master-bot` (or whatever your file path is for your bot)
-3. Type `node index.js`
-4. The command prompt should then display `Ready!`, this means your bot should be online!
+2. You can do this by typing `cd C:\Bots\master-bot` (or whatever your file path is for your bot).
+3. Run the lavalink jar file using `java -jar Lavalink.jar` in a separate terminal.
+4. Run `node index.js`.
