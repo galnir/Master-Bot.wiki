@@ -1,6 +1,3 @@
-<h1>Master Bot Wiki</h1>
-<p> Welcome to the Master Bot Wiki. Here you can find helpful guides and tips created by Master Bot's contributors to help you get started.</p>
-<h2>Contents</h2>
 <ul>
 <li><a href="https://github.com/galnir/Master-Bot/wiki/Creating-bot-on-Windows">Running the bot on Windows</a></li>
 <li><a href="https://github.com/galnir/Master-Bot/wiki/Creating-configuration-file">Creating configuration file</a></li>
