@@ -1,0 +1,21 @@
+# Setting up LavaLink on Repl.it
+[![image](https://repl.it/badge/github/DarrenOfficial/lavalink-replit)](https://replit.com/github/DarrenOfficial/lavalink-replit)
+
+## Instructions
+ * Clicking the button above, signing up or logging in and waiting for repl.it creates your lavalink project
+ * Once everything is done, click the "Run" button and keep waiting for it until you see the link on the right corner like mine
+![](https://user-images.githubusercontent.com/69381154/147846295-0b77285f-882c-4801-b903-0d261f4525c4.jpg)
+✍Notes: Your lavalink repl.it's link will like this: https://lavalink-replit."yourusername".repl.co
+
+## Setting bot
+ * The default port to connect is 443 and the default password is `maybeiwasboring`
+ * Open your bot project folder, click on `config.json`:
+ * At "lava_host", copy your link on repl.it and you need to remove `https://` for bot working
+ * At "lava_pass", copy the default password `maybeiwasboring`
+
+➤ It should be like this:
+![](https://user-images.githubusercontent.com/69381154/147846574-53ea525c-76a6-46fa-9927-f25d2d7ecf86.jpg)
+
+### How to keep the replit on with freshping
+Go to freshping, and set HTTP request to your discord bot I.e. https://lavalink-replit.<yourusername>.repl.co/metrics and it should show that it's online.
+![](https://camo.githubusercontent.com/dae867137d9f7289637a8835f4ca723477c675fdf3ac78adc485b3a5a8948468/68747470733a2f2f64617272656e6e617468616e61656c2e636f6d2f63646e2f38373345334142342d383836322d343941322d423546362d3541304239374533424346312e6a706567)
