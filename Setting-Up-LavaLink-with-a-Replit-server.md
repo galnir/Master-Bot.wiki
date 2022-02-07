@@ -10,7 +10,7 @@
 ## Setting bot
  * The default port to connect is 443 and the default password is `maybeiwasboring`
  * Open your bot project folder, click on `config.json`:
- * For `"lava_host"` in your `config.json`, set the value to `lavalink-replit.<yourusername>.repl.co`
+ * For `"lava_host"` in your `config.json`, set the value to `"lavalink-replit.<yourusername>.repl.co"`
  * For `"lava_pass"` in your `config.json`, set the value to `"maybeiwasboring"`
  * For `"lava_port"` in your `config.json`, set the value to `443`
  * For `"lava_secure"` in your `config.json`, set the value to `true`
