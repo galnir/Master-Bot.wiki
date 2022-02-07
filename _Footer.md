@@ -6,7 +6,7 @@
 
 [Running the bot on a Raspberry Pi](https://github.com/galnir/Master-Bot/wiki/Running-the-bot-on-a-Raspberry-Pi)
 
-[Setting up LavaLink  with a Repl.it server](https://github.com/galnir/Master-Bot/wiki/Setting-Up-LavaLink-with a-Replit-server)
+[Setting up LavaLink  with a Replit server](https://github.com/galnir/Master-Bot/wiki/Setting-Up-LavaLink-with a-Replit-server)
 
 [Setting up LavaLink  with a public server](https://github.com/galnir/Master-Bot/wiki/Setting-Up-LavaLink-with-a-public-LavaLink-Server)
 
