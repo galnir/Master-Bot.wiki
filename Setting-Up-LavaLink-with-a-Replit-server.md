@@ -16,7 +16,12 @@
  * For `"lava_secure"` in your `config.json`, set the value to `true`
 
 ➤ It should be like this:
-![](https://user-images.githubusercontent.com/69381154/147846574-53ea525c-76a6-46fa-9927-f25d2d7ecf86.jpg)
+```
+ "lava_host": "lavalink-replit.<yourusername>.repl.co",
+ "lava_pass": "maybeiwasboring",
+ "lava_port": 443,
+ "lava_secure": true,
+```
 
 ### How to keep the replit on with freshping
 Go to freshping, and set HTTP request to your discord bot I.e. https://lavalink-replit.<yourusername>.repl.co/metrics and it should show that it's online.
