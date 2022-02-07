@@ -1,4 +1,4 @@
-# Setting up LavaLink on Repl.it
+# Setting Up LavaLink with a Replit server
 [![image](https://repl.it/badge/github/DarrenOfficial/lavalink-replit)](https://replit.com/github/DarrenOfficial/lavalink-replit)
 
 ## Instructions
