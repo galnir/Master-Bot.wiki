@@ -10,8 +10,10 @@
 ## Setting bot
  * The default port to connect is 443 and the default password is `maybeiwasboring`
  * Open your bot project folder, click on `config.json`:
- * At "lava_host", copy your link on repl.it and you need to remove `https://` for bot working
- * At "lava_pass", copy the default password `maybeiwasboring`
+ * For `"lava_host"` in your `config.json`, set the value to `lavalink-replit.<yourusername>.repl.co`
+ * For `"lava_pass"` in your `config.json`, set the value to `"maybeiwasboring"`
+ * For `"lava_port"` in your `config.json`, set the value to `443`
+ * For `"lava_secure"` in your `config.json`, set the value to `true`
 
 ➤ It should be like this:
 ![](https://user-images.githubusercontent.com/69381154/147846574-53ea525c-76a6-46fa-9927-f25d2d7ecf86.jpg)
