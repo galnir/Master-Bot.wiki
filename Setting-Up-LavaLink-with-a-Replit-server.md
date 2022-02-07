@@ -5,7 +5,7 @@
  * Clicking the button above, signing up or logging in and waiting for repl.it creates your lavalink project
  * Once everything is done, click the "Run" button and keep waiting for it until you see the link on the right corner like mine
 ![](https://user-images.githubusercontent.com/69381154/147846295-0b77285f-882c-4801-b903-0d261f4525c4.jpg)
-✍Notes: Your lavalink repl.it's link will like this: https://lavalink-replit."yourusername".repl.co
+✍Notes: Your lavalink repl.it's link will like this: https://lavalink-replit.<yourusername>.repl.co
 
 ## Setting bot
  * The default port to connect is 443 and the default password is `maybeiwasboring`
