@@ -24,5 +24,5 @@
 ```
 
 ### How to keep the replit on with freshping
-Go to freshping, and set HTTP request to your discord bot I.e. `https://lavalink-replit.<yourusername>.repl.co/metrics` and it should show that it's online.
+Go to [freshping](https://www.freshworks.com/website-monitoring/), and set HTTP request to your discord bot I.e. `https://lavalink-replit.<yourusername>.repl.co/metrics` and it should show that it's online.
 ![](https://camo.githubusercontent.com/dae867137d9f7289637a8835f4ca723477c675fdf3ac78adc485b3a5a8948468/68747470733a2f2f64617272656e6e617468616e61656c2e636f6d2f63646e2f38373345334142342d383836322d343941322d423546362d3541304239374533424346312e6a706567)
